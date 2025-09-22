@@ -1,0 +1,12 @@
+body{
+    background-image: url(https://www.saga.co.uk/helix-contentlibrary/exceptional/2023/06/is-bmi-accurate.jpg);
+}
+.card {
+  background-color: rgba(225, 225, 225, 0.2) ;
+  backdrop-filter: blur(8px); 
+}
+button{
+  border: 1px;
+  background-color: bisque;
+
+}
